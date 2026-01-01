@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base night theme -->
+    <style name="Base.Theme.CampusEventHub" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary brand color (green, same as light) -->
+        <item name="colorPrimary">@color/green</item>
+        <item name="colorPrimaryVariant">@color/green</item>
+        <item name="colorOnPrimary">@color/black</item> <!-- Text/icon color on top of green -->
+
+        <!-- Background colors for dark mode -->
+        <item name="colorSurface">@color/black</item>  <!-- Main background -->
+        <item name="colorOnSurface">@color/white</item> <!-- Text/icons on dark bg -->
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/green</item>
+        <item name="android:windowLightStatusBar">false</item> <!-- White icons on status bar -->
+    </style>
+
+    <style name="Theme.CampusEventHub" parent="Base.Theme.CampusEventHub" />
+
+</resources>
